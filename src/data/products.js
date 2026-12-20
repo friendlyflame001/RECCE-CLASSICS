@@ -25,12 +25,12 @@ export const products = [
     was: 29400,
     blurb: 'Oversized round neck with contrast trims and a single RCC mark.',
     description:
-      'Oversized round-neck ringer tee with a contrast neck rib and sleeve cuffs, finished with an RCC chest logo. The black colourway carries "Dream Bigger. Move Different." printed small on the lower back.',
+      'Oversized round-neck ringer tee with a contrast neck rib and sleeve cuffs, finished with an RCC chest logo. Both colourways carry "Dream Bigger. Move Different." printed small on the lower back.',
     details: [
       'Oversized fit, round neck',
       'Contrast neck rib and sleeve cuffs',
       'RCC chest logo',
-      'Black colourway: tagline printed on the lower back',
+      'Tagline printed on the lower back',
     ],
     colors: [
       { name: 'Black / White trim', swatch: '#141315', trim: '#F4F1EA', views: [['Front', P + 'ringer-tee-black-front.webp'], ['Back', P + 'ringer-tee-black-back.webp']] },
@@ -49,9 +49,9 @@ export const products = [
       'Boxy cropped fit in a textured fabric with a small RCC chest logo. Three colourways, one silhouette.',
     details: ['Boxy cropped fit', 'Textured fabric', 'Small RCC chest logo'],
     colors: [
-      { name: 'Black', swatch: '#141315', views: [['Front', P + 'cropped-longsleeve-black.webp']] },
-      { name: 'White', swatch: '#F4F1EA', views: [['Front', P + 'cropped-longsleeve-white.webp']] },
-      { name: 'Blue', swatch: '#2A4FA8', views: [['Front', P + 'cropped-longsleeve-blue.webp']] },
+      { name: 'Black', swatch: '#141315', views: [['Front', P + 'cropped-longsleeve-black.webp'], ['Back', P + 'cropped-longsleeve-black-back.webp']] },
+      { name: 'White', swatch: '#F4F1EA', views: [['Front', P + 'cropped-longsleeve-white.webp'], ['Back', P + 'cropped-longsleeve-white-back.webp']] },
+      { name: 'Blue', swatch: '#2A4FA8', views: [['Front', P + 'cropped-longsleeve-blue.webp'], ['Back', P + 'cropped-longsleeve-blue-back.webp']] },
     ],
   },
   {
@@ -103,7 +103,7 @@ export const products = [
     description:
       'Boxy sleeveless cut with raw-edge armholes and an RCC chest logo. One colour, zero noise.',
     details: ['Boxy sleeveless cut', 'Raw-edge armholes', 'RCC chest logo'],
-    colors: [{ name: 'Black', swatch: '#141315', views: [['Front', P + 'armless-black.webp']] }],
+    colors: [{ name: 'Black', swatch: '#141315', views: [['Front', P + 'armless-black.webp'], ['Back', P + 'armless-black-back.webp']] }],
   },
 ]
 

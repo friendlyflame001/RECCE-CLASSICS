@@ -31,5 +31,5 @@ export const DEFAULT_SETTINGS = {
   whatsappNumber: '2347066226234',
   deliveryFee: 0,
   deliveryNote: '',
-  bank: { bankName: '', accountName: '', accountNumber: '', note: '' },
+  bank: { bankName: 'Kuda Bank', accountName: 'Fashakin Sherif', accountNumber: '2078839308', note: '' },
 }
