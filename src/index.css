@@ -121,6 +121,47 @@
   line-height: 1;
 }
 
+/* ---------- trademark mark ---------- */
+.tm {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 0.65em;
+  line-height: 0;
+  letter-spacing: 0;
+  text-transform: none;
+  vertical-align: baseline;
+  position: relative;
+  top: -0.55em;
+  margin-left: 0.04em;
+}
+.tm-display {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 0.26em;
+  line-height: 1;
+  letter-spacing: 0;
+  vertical-align: top;
+  margin-left: 0.1em;
+  transform: translateY(0.2em);
+}
+.logo-wrap {
+  position: relative;
+  display: inline-block;
+  line-height: 0;
+}
+.logo-tm {
+  position: absolute;
+  top: 6%;
+  left: 100%;
+  margin-left: -0.25em;
+  font-family: var(--font-body);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0;
+  color: inherit;
+}
+
 /* ---------- marquee ---------- */
 .marquee-track {
   display: flex;

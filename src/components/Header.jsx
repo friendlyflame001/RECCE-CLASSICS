@@ -3,6 +3,7 @@ import { Link, NavLink, useLocation } from 'react-router-dom'
 import { waLink } from '../lib/format.js'
 import { CONTACT } from '../data/products.js'
 import { useStore } from '../store/StoreContext.jsx'
+import { Logo } from './TM.jsx'
 
 const LINKS = [
   { to: '/shop', label: 'Shop' },
@@ -52,7 +53,7 @@ export default function Header() {
         >
           <div className="mx-auto flex h-16 max-w-[1500px] items-center justify-between px-5 md:h-20 md:px-10">
             <Link to="/" aria-label="RECCE CLASSICS home" className="shrink-0">
-              <img src="/assets/brand/rcc-logo-white.png" alt="RECCE CLASSICS" className="h-8 w-auto md:h-10" />
+              <Logo src="/assets/brand/rcc-logo-white.png" imgClass="h-8 w-auto md:h-10" tmClass="text-[8px] md:text-[10px] text-cream" />
             </Link>
 
             <nav className="absolute left-1/2 hidden -translate-x-1/2 items-center gap-10 md:flex">

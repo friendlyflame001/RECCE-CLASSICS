@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { naira, paidMessage, waLink } from '../lib/format.js'
+import TM from '../components/TM.jsx'
 
 const STATUS = {
   awaiting: ['Awaiting payment', 'bg-[#d9a441] text-ink'],
@@ -128,7 +129,7 @@ export default function Order() {
               </a>
             )}
             {order.status === 'paid' && <p className="text-lg text-cream/80">Payment confirmed. We are getting your order ready.</p>}
-            {order.status === 'delivered' && <p className="text-lg text-cream/80">This order has been delivered. Thank you for choosing RECCE CLASSICS.</p>}
+            {order.status === 'delivered' && <p className="text-lg text-cream/80">This order has been delivered. Thank you for choosing RECCE CLASSICS<TM />.</p>}
             {order.status === 'cancelled' && <p className="text-lg text-cream/80">This order was cancelled. Message us if this is a mistake.</p>}
           </div>
 

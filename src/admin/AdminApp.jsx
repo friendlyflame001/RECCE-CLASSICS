@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Btn, Field, inputCls, Stat, Badge } from './ui.jsx'
+import { Logo } from '../components/TM.jsx'
 import Orders from './Orders.jsx'
 import Catalogue from './Catalogue.jsx'
 import Settings from './Settings.jsx'
@@ -45,7 +46,7 @@ export default function AdminApp() {
   }, [authed, reload])
 
   useEffect(() => {
-    document.title = 'RECCE CLASSICS Admin'
+    document.title = 'RECCE CLASSICS\u2122 Admin'
   }, [])
 
   if (!authed) return <Login onDone={() => setAuthed(true)} />
@@ -55,7 +56,7 @@ export default function AdminApp() {
       <header className="sticky top-0 z-50 border-b border-cream/10 bg-ink/95 backdrop-blur">
         <div className="mx-auto flex max-w-[1400px] items-center justify-between gap-4 px-5 py-3 md:px-8">
           <div className="flex items-center gap-4">
-            <img src="/assets/brand/rcc-logo-white.png" alt="RCC" className="h-8 w-auto" />
+            <Logo src="/assets/brand/rcc-logo-white.png" imgClass="h-8 w-auto" tmClass="text-[8px] text-cream" />
             <span className="hidden border-l border-cream/20 pl-4 text-[11px] font-semibold uppercase tracking-[0.3em] text-cream/50 sm:block">Admin</span>
           </div>
           <div className="flex items-center gap-2">
@@ -140,7 +141,7 @@ function Login({ onDone }) {
   return (
     <div className="grid min-h-screen place-items-center bg-ink px-5">
       <form onSubmit={submit} className="w-full max-w-sm border border-cream/12 bg-offblack p-8">
-        <img src="/assets/brand/rcc-logo-white.png" alt="RCC" className="mx-auto h-12 w-auto" />
+        <div className="text-center"><Logo src="/assets/brand/rcc-logo-white.png" imgClass="h-12 w-auto" tmClass="text-[10px] text-cream" /></div>
         <h1 className="mt-6 text-center font-display text-3xl uppercase text-cream">Admin</h1>
         <Field label="Password" className="mt-7">
           <input type="password" autoFocus className={inputCls} value={pw} onChange={(e) => setPw(e.target.value)} autoComplete="current-password" />

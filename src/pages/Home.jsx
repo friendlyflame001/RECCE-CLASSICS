@@ -6,12 +6,13 @@ import ProductCard from '../components/ProductCard.jsx'
 import { lookbook, DISCOUNT } from '../data/products.js'
 import { useStore } from '../store/StoreContext.jsx'
 import { waLink } from '../lib/format.js'
+import TM, { Logo } from '../components/TM.jsx'
 
 const MARQUEE = [
   `${DISCOUNT}% off everything`,
   'Dream Bigger',
   'Move Different',
-  'Recce Classics',
+  <>Recce Classics<TM /></>,
   'Drop 001',
 ]
 
@@ -59,7 +60,10 @@ function Hero() {
           <h1 className="text-[clamp(4.2rem,15vw,12.5rem)] leading-[0.88] text-cream lg:text-[clamp(5rem,10.4vw,11rem)]">
             {wordmark.map((w, i) => (
               <span key={w} className="hero-line">
-                <span style={{ animationDelay: `${0.15 + i * 0.12}s` }}>{w}</span>
+                <span style={{ animationDelay: `${0.15 + i * 0.12}s` }}>
+                  {w}
+                  {i === wordmark.length - 1 && <TM display />}
+                </span>
               </span>
             ))}
           </h1>
@@ -142,7 +146,7 @@ export function BrandTile() {
       to="/shop"
       className="group relative flex aspect-[4/5] flex-col items-center justify-center overflow-hidden bg-rcred p-6 text-center text-warmwhite"
     >
-      <img src="/assets/brand/rcc-logo-white.png" alt="" className="w-1/2 max-w-[180px] transition-transform duration-700 group-hover:scale-110" />
+      <Logo src="/assets/brand/rcc-logo-white.png" className="w-1/2 max-w-[180px] transition-transform duration-700 group-hover:scale-110" imgClass="w-full" tmClass="text-sm md:text-base" />
       <p className="mt-7 font-display text-3xl uppercase leading-none md:text-5xl">{DISCOUNT}% off<br />every piece</p>
       <p className="mt-5 text-[10px] font-semibold uppercase tracking-[0.3em] opacity-80">Shop the drop &rarr;</p>
     </Link>
@@ -163,7 +167,7 @@ function Story() {
             Built for the world.
           </h2>
           <p className="mt-8 max-w-xl text-base leading-relaxed text-ink/70 md:text-lg">
-            RECCE Classics comes out of a Nigerian student and campus environment with global
+            RECCE Classics<TM /> comes out of a Nigerian student and campus environment with global
             ambition. We keep branding quiet and let cut, fabric and colour do the talking: matte
             fabrics, clean contrast trims and a single RCC mark. Pieces made for people who move
             different.
