@@ -1,0 +1,5 @@
+# Everything public is crawlable, including the favicon and icon files.
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api/
