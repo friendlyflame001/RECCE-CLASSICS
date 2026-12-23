@@ -1,4 +1,4 @@
-import { useRef } from 'react'
+import { Fragment, useRef } from 'react'
 import { Link } from 'react-router-dom'
 import Reveal from '../lib/Reveal.jsx'
 import Marquee from '../components/Marquee.jsx'
@@ -38,7 +38,7 @@ export default function Home() {
 /* ------------------------------------------------------------------ */
 
 function Hero() {
-  const wordmark = ['RECCE', 'CLASSICS']
+  const wordmark = ['RECCE', 'Classics']
   return (
     <section className="relative flex min-h-[100svh] items-center overflow-hidden pt-36 pb-16 md:pt-40">
       {/* quiet background light */}
@@ -57,14 +57,17 @@ function Hero() {
             Drop 001 <span className="opacity-40">/</span> {DISCOUNT}% off
           </p>
 
-          <h1 className="text-[clamp(4.2rem,15vw,12.5rem)] leading-[0.88] text-cream lg:text-[clamp(5rem,10.4vw,11rem)]">
+          <h1 className="text-[clamp(4.2rem,15vw,12.5rem)] uppercase leading-[0.88] text-cream lg:text-[clamp(5rem,10.4vw,11rem)]">
             {wordmark.map((w, i) => (
-              <span key={w} className="hero-line">
-                <span style={{ animationDelay: `${0.15 + i * 0.12}s` }}>
-                  {w}
-                  {i === wordmark.length - 1 && <TM display />}
+              <Fragment key={w}>
+                <span className="hero-line">
+                  <span style={{ animationDelay: `${0.15 + i * 0.12}s` }}>
+                    {w}
+                    {i === wordmark.length - 1 && <TM display />}
+                  </span>
                 </span>
-              </span>
+                {i < wordmark.length - 1 && ' '}
+              </Fragment>
             ))}
           </h1>
 

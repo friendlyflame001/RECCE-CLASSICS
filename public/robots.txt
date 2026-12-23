@@ -3,3 +3,7 @@ User-agent: *
 Allow: /
 Disallow: /admin
 Disallow: /api/
+Disallow: /checkout
+Disallow: /order/
+
+Sitemap: https://recce-classics.vercel.app/sitemap.xml

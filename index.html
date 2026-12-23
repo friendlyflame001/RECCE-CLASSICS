@@ -10,17 +10,84 @@
     <link rel="manifest" href="/site.webmanifest" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#141315" />
-    <meta name="description" content="RECCE CLASSICS™. Luxury streetwear from Nigeria. Minimal branding, built to move. Drop 001 is live with 15% off." />
-    <meta property="og:title" content="RECCE CLASSICS™ | Dream Bigger. Move Different." />
-    <meta property="og:description" content="Luxury streetwear. Minimal branding. Built to move. Drop 001 is live with 15% off." />
+    <link rel="canonical" href="https://recce-classics.vercel.app/" />
+    <meta name="description" content="RECCE CLASSICS™ is a Nigerian streetwear brand. Luxury streetwear with minimal branding, built to move. Drop 001 is live with 15% off." />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta property="og:site_name" content="RECCE CLASSICS" />
+    <meta property="og:locale" content="en_NG" />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="/assets/lookbook/ringer-tee-black.jpg" />
+    <meta property="og:url" content="https://recce-classics.vercel.app/" />
+    <meta property="og:title" content="RECCE CLASSICS™ | Dream Bigger. Move Different." />
+    <meta property="og:description" content="Nigerian streetwear. Luxury feel, minimal branding, built to move. Drop 001 is live with 15% off." />
+    <meta property="og:image" content="https://recce-classics.vercel.app/assets/lookbook/ringer-tee-black.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="RECCE CLASSICS™ | Dream Bigger. Move Different." />
+    <meta name="twitter:description" content="Nigerian streetwear. Luxury feel, minimal branding, built to move. Drop 001 is live with 15% off." />
+    <meta name="twitter:image" content="https://recce-classics.vercel.app/assets/lookbook/ringer-tee-black.jpg" />
     <title>RECCE CLASSICS™ | Dream Bigger. Move Different.</title>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://recce-classics.vercel.app/#organization",
+            "name": "RECCE CLASSICS",
+            "alternateName": "RCC",
+            "url": "https://recce-classics.vercel.app/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://recce-classics.vercel.app/icon-512.png",
+              "width": 512,
+              "height": 512
+            },
+            "description": "Nigerian streetwear brand. Luxury streetwear with minimal branding, built to move.",
+            "slogan": "Dream Bigger. Move Different.",
+            "areaServed": "NG",
+            "address": { "@type": "PostalAddress", "addressCountry": "NG" },
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "customer service",
+              "telephone": "+2347066226234",
+              "areaServed": "NG",
+              "availableLanguage": "English"
+            },
+            "sameAs": [
+              "https://www.tiktok.com/@recceclassic2",
+              "https://www.instagram.com/recceclassic1/"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://recce-classics.vercel.app/#website",
+            "url": "https://recce-classics.vercel.app/",
+            "name": "RECCE CLASSICS",
+            "publisher": { "@id": "https://recce-classics.vercel.app/#organization" }
+          }
+        ]
+      }
+    </script>
     <link rel="preload" href="/fonts/v27-1Ptgg87LROyAm3Kz-C8.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="/fonts/fonts.css" />
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <!--seo-static-->
+      <main class="flex min-h-screen flex-col items-center justify-center px-6 text-center text-cream">
+        <h1 class="font-display text-6xl uppercase md:text-8xl">RECCE Classics</h1>
+        <p class="mt-6 max-w-xl text-base leading-relaxed text-cream/70 md:text-lg">
+          RECCE CLASSICS&trade; is a Nigerian streetwear brand. We make ringer tees, cropped long sleeves, balloon
+          joggers, wide-leg shorts and armless tops with minimal branding and a single RCC mark. Dream Bigger.
+          Move Different.
+        </p>
+        <nav class="mt-8 flex gap-6 text-sm uppercase tracking-widest">
+          <a href="/shop">Shop</a>
+          <a href="/lookbook">Lookbook</a>
+          <a href="/contact">Contact</a>
+        </nav>
+      </main>
+      <!--/seo-static-->
+    </div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
